@@ -1,0 +1,15 @@
+{
+  "name": "Ryan's Executive Fitness Cockpit",
+  "short_name": "Fitness Cockpit",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070A0F",
+  "theme_color": "#070A0F",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
